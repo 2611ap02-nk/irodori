@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="jp">
+<html lang="ja">
 
 <head>
     <meta charset="UTF-8">
@@ -24,14 +24,14 @@
             <nav class="l-header__nav">
                 <ul class="l-header__links">
                     <li><a href="./">トップページ</a></li>
-                    <li><a href="">メニュー</a></li>
-                    <li><a href="">コース</a></li>
+                    <li><a href="./menu/">メニュー</a></li>
                     <li><a href="">ご利用ガイド</a></li>
                     <li><a href="">よくある質問</a></li>
+                    <li><a href="">ログイン</a></li>
                 </ul>
             </nav>
             <div class="l-header__button">
-                <a href="">今すぐ始める</a>
+                <a href="./start/">今すぐ始める</a>
             </div>
         </div>
     </header>
@@ -76,8 +76,8 @@
                                 <img src="https://placehold.jp/160x160.png" alt="">
                             </div>
                             <dl class="p-panel__text">
-                                <dt>全メニュー<br>管理栄養士監修</dt>
-                                <dd>どのメニューも、<br>一食分でとれる栄養を<br>専門家が考え抜きました。</dd>
+                                <dt>レンジで温めて<br>そのまま食卓へ</dt>
+                                <dd>温めるだけの簡単調理で<br>忙しい中でもお手軽に<br>お召し上がりいただけます</dd>
                             </dl>
                         </div>
                         <div class="p-panel__item">
@@ -85,8 +85,8 @@
                                 <img src="https://placehold.jp/160x160.png" alt="">
                             </div>
                             <dl class="p-panel__text">
-                                <dt>全メニュー<br>管理栄養士監修</dt>
-                                <dd>どのメニューも、<br>一食分でとれる栄養を<br>専門家が考え抜きました。</dd>
+                                <dt>こだわりの彩りで<br>食卓が華やかに</dt>
+                                <dd>栄養だけでなく<br>食欲をそそる彩りも<br>こだわりのひとつです</dd>
                             </dl>
                         </div>
                     </div>
@@ -103,54 +103,172 @@
                 </div>
                 <!-- start menuList -->
                 <ul class="p-menu">
+                    <!-- 01 -->
                     <li class="p-menu__item">
-                        <a href="">
-                            <div class="p-menu__img">
-                                <img src="https://placehold.jp/300x300.png" alt="">
+                        <a href="./menu/m001/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m001/main.webp" alt="鶏肉の塩麹焼きと彩り野菜">
+                                </div>
                                 <ul class="p-menu__tags">
-                                    <li class="p-menu__tag p-menu__tag--western">洋食</li>
+                                    <li class="p-menu__tag p-menu__tag--genre">和食</li>
+                                    <li class="p-menu__tag p-menu__tag--main">鶏肉</li>
                                 </ul>
                             </div>
-                            <h4 class="p-menu__title">彩り野菜と鶏肉のグリル</h4>
-                            <p class="p-menu__caption">キャプションキャプションキャプションキャプションキャプションキャプ…</p>
+                            <h4 class="p-menu__title">鶏肉の塩麹焼きと彩り野菜</h4>
+                            <p class="p-menu__caption">塩麹でしっとり焼き上げた鶏肉に、旬の彩り野菜を添えた満足感のある一皿。</p>
                             <ul class="p-menu__detail">
-                                <li>218kcal</li>
-                                <li>糖質20.6g</li>
-                                <li>たんぱく質19.4g</li>
+                                <li>320kcal</li>
+                                <li>糖質20.0g</li>
+                                <li>たんぱく質28.5g</li>
+                            </ul>
+                        </a>
+                    </li>
+                    <!-- 03 -->
+                    <li class="p-menu__item">
+                        <a href="./menu/m003/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m003/main.webp" alt="豚肉と茄子の生姜焼き">
+                                </div>
+                                <ul class="p-menu__tags">
+                                    <li class="p-menu__tag p-menu__tag--genre">和食</li>
+                                    <li class="p-menu__tag p-menu__tag--main">豚肉</li>
+                                </ul>
+                            </div>
+                            <h4 class="p-menu__title">豚肉と茄子の生姜焼き</h4>
+                            <p class="p-menu__caption">生姜の香りと甘辛い味付けが食欲をそそる、豚肉と茄子の相性抜群な一品。</p>
+                            <ul class="p-menu__detail">
+                                <li>365kcal</li>
+                                <li>糖質25.0g</li>
+                                <li>たんぱく質24.0g</li>
+                            </ul>
+                        </a>
+                    </li>
+                    <!-- 05 -->
+                    <li class="p-menu__item">
+                        <a href="./menu/m005/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m005/main.webp" alt="彩り野菜と鶏肉のハーブグリル">
+                                </div>
+                                <ul class="p-menu__tags">
+                                    <li class="p-menu__tag p-menu__tag--genre">洋食</li>
+                                    <li class="p-menu__tag p-menu__tag--main">鶏肉</li>
+                                </ul>
+                            </div>
+                            <h4 class="p-menu__title">彩り野菜と鶏肉のハーブグリル</h4>
+                            <p class="p-menu__caption">香ばしく焼いた鶏肉と色とりどりの野菜を、爽やかなハーブの香りとともに楽しめます。</p>
+                            <ul class="p-menu__detail">
+                                <li>310kcal</li>
+                                <li>糖質18.0g</li>
+                                <li>たんぱく質29.0g</li>
+                            </ul>
+                        </a>
+                    </li>
+                    <!-- 08 -->
+                    <li class="p-menu__item">
+                        <a href="./menu/m008/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m008/main.webp" alt="ほうれん草ときのこのキッシュ風プレート">
+                                </div>
+                                <ul class="p-menu__tags">
+                                    <li class="p-menu__tag p-menu__tag--genre">洋食</li>
+                                    <li class="p-menu__tag p-menu__tag--main">卵</li>
+                                </ul>
+                            </div>
+                            <h4 class="p-menu__title">ほうれん草ときのこのキッシュ風プレート</h4>
+                            <p class="p-menu__caption">卵のまろやかさに、ほうれん草ときのこの豊かな風味を合わせた彩り豊かなプレート。</p>
+                            <ul class="p-menu__detail">
+                                <li>305kcal</li>
+                                <li>糖質19.0g</li>
+                                <li>たんぱく質18.0g</li>
+                            </ul>
+                        </a>
+                    </li>
+                    <!-- 09 -->
+                    <li class="p-menu__item">
+                        <a href="./menu/m009/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m009/main.webp" alt="鶏肉とブロッコリーの黒酢あん">
+                                </div>
+                                <ul class="p-menu__tags">
+                                    <li class="p-menu__tag p-menu__tag--genre">中華</li>
+                                    <li class="p-menu__tag p-menu__tag--main">鶏肉</li>
+                                </ul>
+                            </div>
+                            <h4 class="p-menu__title">鶏肉とブロッコリーの黒酢あん</h4>
+                            <p class="p-menu__caption">コクのある黒酢あんを絡めた鶏肉に、ブロッコリーの食感が楽しい中華プレート。</p>
+                            <ul class="p-menu__detail">
+                                <li>325kcal</li>
+                                <li>糖質23.0g</li>
+                                <li>たんぱく質28.0g</li>
+                            </ul>
+                        </a>
+                    </li>
+                    <!-- 12 -->
+                    <li class="p-menu__item">
+                        <a href="./menu/m012/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m012/main.webp" alt="彩り野菜のヘルシービビンバ">
+                                </div>
+                                <ul class="p-menu__tags">
+                                    <li class="p-menu__tag p-menu__tag--genre">エスニック</li>
+                                    <li class="p-menu__tag p-menu__tag--main">牛肉</li>
+                                </ul>
+                            </div>
+                            <h4 class="p-menu__title">彩り野菜のヘルシービビンバ</h4>
+                            <p class="p-menu__caption">甘辛い牛肉とナムルを彩りよく盛り付けた、野菜もお肉も楽しめる満足ビビンバ。</p>
+                            <ul class="p-menu__detail">
+                                <li>385kcal</li>
+                                <li>糖質37.0g</li>
+                                <li>たんぱく質24.0g</li>
+                            </ul>
+                        </a>
+                    </li>
+                    <!-- 13 -->
+                    <li class="p-menu__item">
+                        <a href="./menu/m013/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m013/main.webp" alt="鶏肉のガパオライス">
+                                </div>
+                                <ul class="p-menu__tags">
+                                    <li class="p-menu__tag p-menu__tag--genre">エスニック</li>
+                                    <li class="p-menu__tag p-menu__tag--main">鶏肉</li>
+                                </ul>
+                            </div>
+                            <h4 class="p-menu__title">鶏肉のガパオライス</h4>
+                            <p class="p-menu__caption">バジルの爽やかな香りと鶏肉の旨みが広がる、彩り豊かなタイ風ワンプレート。</p>
+                            <ul class="p-menu__detail">
+                                <li>420kcal</li>
+                                <li>糖質39.0g</li>
+                                <li>たんぱく質27.0g</li>
                             </ul>
                         </a>
                     </li>
 
+                    <!-- 14 -->
                     <li class="p-menu__item">
-                        <a href="">
-                            <div class="p-menu__img">
-                                <img src="https://placehold.jp/300x300.png" alt="">
+                        <a href="./menu/m014/">
+                            <div class="p-menu__visual">
+                                <div class="p-menu__img">
+                                    <img src="./images/menu/m014/main.webp" alt="白身魚のスパイスカレー">
+                                </div>
                                 <ul class="p-menu__tags">
-                                    <li class="p-menu__tag p-menu__tag--western">洋食</li>
+                                    <li class="p-menu__tag p-menu__tag--genre">エスニック</li>
+                                    <li class="p-menu__tag p-menu__tag--main">魚</li>
                                 </ul>
                             </div>
-                            <h4 class="p-menu__title">彩り野菜と鶏肉のグリル</h4>
-                            <p class="p-menu__caption">キャプションキャプションキャプションキャプションキャプションキャプ…</p>
+                            <h4 class="p-menu__title">白身魚のスパイスカレー</h4>
+                            <p class="p-menu__caption">白身魚のやさしい旨みと数種類のスパイスが調和した、香り豊かなカレープレート。</p>
                             <ul class="p-menu__detail">
-                                <li>218kcal</li>
-                                <li>糖質20.6g</li>
-                            </ul>
-                        </a>
-                    </li>
-
-                    <li class="p-menu__item">
-                        <a href="">
-                            <div class="p-menu__img">
-                                <img src="https://placehold.jp/300x300.png" alt="">
-                                <ul class="p-menu__tags">
-                                    <li class="p-menu__tag p-menu__tag--western">洋食</li>
-                                </ul>
-                            </div>
-                            <h4 class="p-menu__title">彩り野菜と鶏肉のグリル</h4>
-                            <p class="p-menu__caption">キャプションキャプションキャプションキャプションキャプションキャプ…</p>
-                            <ul class="p-menu__detail">
-                                <li>218kcal</li>
-                                <li>糖質20.6g</li>
+                                <li>390kcal</li>
+                                <li>糖質40.0g</li>
+                                <li>たんぱく質25.0g</li>
                             </ul>
                         </a>
                     </li>
@@ -158,7 +276,7 @@
                 <!-- end menuList -->
                 <div class="p-buttonWrap">
                     <div class="c-button">
-                        <a href="">メニューをもっと見る</a>
+                        <a href="./menu/">メニューをもっと見る</a>
                     </div>
                 </div>
             </div>
@@ -293,6 +411,7 @@
                         <li><a href="">コース</a></li>
                         <li><a href="">ご利用ガイド</a></li>
                         <li><a href="">よくある質問</a></li>
+                        <li><a href="">ログイン</a></li>
                     </ul>
                 </div>
                 <div class="l-footer__button">
