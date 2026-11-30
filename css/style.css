@@ -11,6 +11,7 @@ body, h1, h2, h3, h4, p, figure {
 }
 img, picture {
     max-width: 100%;
+    vertical-align: bottom;
 }
 input, button, textarea, select {
     font: inherit;
@@ -56,6 +57,7 @@ a {
     background-color: #fff;
     width: 100%;
     position: fixed;
+    z-index: 999;
 }
 
 .l-header__inner {
@@ -107,6 +109,7 @@ a {
     padding: 1rem 3rem;
     border-radius: 999px;
     font-size: 1.25rem;
+    display: inline-block;
 }
 
 .l-header__button a:hover {
@@ -174,7 +177,7 @@ a {
 
 /* compornent */
 .c-title {
-    margin-bottom: 2rem;
+    margin-bottom: 40px;
 }
 .c-title__main {
     font-size: 2rem;
@@ -186,7 +189,27 @@ a {
     font-size: .85rem;
     margin-bottom: .85rem;
 }
-
+.c-button a {
+    display: inline-block;
+    background-color: #E04A3F;
+    border: 2px solid #E04A3F;
+    color: #fff;
+    font-weight: bold;
+    padding: 1em 2em;
+    text-align: center;
+    border-radius: 999px;
+}
+.c-button a:hover {
+    background-color: #b1271d;
+}
+.c-button--nega a {
+    background-color: #fff;
+    border: 2px solid #E04A3F;
+    color: #E04A3F;
+}
+.c-button--nega a:hover {
+    background-color: #ffd7d4;
+}
 /* project */
 .p-sentence p + p {
     margin-top: 1em;
@@ -217,7 +240,195 @@ a {
     font-size: .85rem;
     margin-top: .5rem;
 }
+
+.p-menu {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(4, 1fr);
+}
+.p-menu__item a {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    gap: .5rem;
+}
+.p-menu__item a:hover {
+    opacity: .8;
+}
+.p-menu__img {
+    position: relative;
+}
+.p-menu__img img {
+    border-radius: 20px;
+}
+.p-menu__tags {
+    position: absolute;
+    left: .85rem;
+    bottom: .85rem;
+}
+.p-menu__tag {
+    background-color: #888;
+    border-radius: 4px;
+    font-size: .85rem;
+    display: inline-block;
+    padding: .4em .85em;
+    line-height: 1;
+}
+.p-menu__title {
+    font-size: 1.25rem;
+}
+.p-menu__caption {
+    font-size: .85rem;
+}
+.p-menu__detail {
+    display: flex;
+}
+.p-menu__detail li {
+    font-size: .85rem;
+        color: rgb(100, 74, 61);
+}
+.p-menu__detail li + li {
+    padding-left: .5em;
+    margin-left: .5em;
+    border-left: 1px solid #ccc;
+}
+.p-course {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.p-course__item {
+    background-color: #fff;
+    padding: 30px;
+    border: 1px solid #ccc;
+    text-align: center;
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    gap: 1rem;
+    border-radius: 20px;
+    position: relative;
+}
+.p-course__copy {
+    font-size: .85rem;
+    color: rgb(100, 74, 61);
+}
+.p-course__course {
+    font-weight: bold;
+    font-size: 1.25rem;
+    line-height: 1.25;
+}
+.p-course__course span {
+    font-size: 3rem;
+}
+.p-course__body {
+    padding-top: 1rem;
+    border-top: 1px solid #ccc;
+}
+.p-course__sub {
+    color: rgb(100, 74, 61);
+    font-size: .85rem;
+}
+.p-course__price {
+    color: #b1271d;
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1.25;
+}
+.p-course__price span {
+    font-size: 2.5rem;
+}
+.p-course__button a {
+    background-color: #fff;
+    border: 2px solid #E04A3F;
+    padding: .5em 2em;
+    border-radius: 999px;
+    color: #E04A3F;
+    font-weight: bold;
+    display: inline-block;
+}
+.p-course__button a:hover {
+    background-color: #ffd7d4;
+}
+/* course reccomend */
+.p-course__item--reccomend {
+    border: 3px solid #E04A3F;
+}
+.p-course__item--reccomend .p-course__reccomend {
+    display: inline-block;
+    position: absolute;
+    top: -1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: auto;
+    font-size: .85rem;
+    padding: .5em 3em;
+    background-color: #E04A3F;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 999px;
+}
+.p-course__item--reccomend .p-course__button a {
+    background-color: #E04A3F;
+    color: #fff;
+}
+.p-course__item--reccomend .p-course__button a:hover {
+    background-color: #b1271d;
+}
+/* news */
+.p-news {
+
+}
+.p-news__item {
+    display: flex;
+    gap: 2rem;
+}
+.p-news__item + .p-news__item {
+    margin-top: 1.85rem;
+    padding-top: 1.85rem;
+    border-top: 1px solid #ccc;
+}
+.p-news__date {
+    color: #888;
+
+}
+.p-news__category {
+    background-color: #ddd;
+    color: #555;
+    font-size: .85rem;
+    font-weight: bold;
+    border-radius: 4px;
+    padding: .2em 1em;
+}
+.p-news__title a {
+    color: #555;
+}
+.p-news__title a:hover {
+    text-decoration: underline;
+}
+.p-buttonWrap {
+    margin-top: 60px;
+    text-align: center;
+}
 /* utility */
 .u-textCenter {
     text-align: center;
+}
+.u-mt10 {
+    margin-top: 10px;
+}
+.u-mt20 {
+    margin-top: 20px;
+}
+.u-mt30 {
+    margin-top: 30px;
+}
+.u-mt40 {
+    margin-top: 40px;
+}
+.u-mt50 {
+    margin-top: 50px;
+}
+.u-mt60 {
+    margin-top: 60px;
 }
