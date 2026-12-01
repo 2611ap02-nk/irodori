@@ -124,6 +124,11 @@ a {
 .l-header__button a:hover {
     background-color: #b1271d;
 }
+.l-header__logo p {
+    font-weight: bold;
+    font-size: 2.5rem;
+    line-height: 1;
+}
 
 /* footer */
 .l-footer {
@@ -182,6 +187,12 @@ a {
     padding-top: 40px;
     margin-top: 40px;
     border-top: 1px solid #ddd;
+}
+
+.l-footer__logo {
+    font-size: 2.5rem;
+    font-weight: bold;
+    line-height: 1;
 }
 
 /* compornent */
@@ -362,6 +373,38 @@ a {
     padding-left: .5em;
     margin-left: .5em;
     border-left: 1px solid #ccc;
+}
+.p-fv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #fff;
+    overflow: hidden;
+    gap: 60px;
+}
+.p-fv__img {
+    width: calc(100% + 10vw);
+    padding: 20px;
+}
+.p-fv__img img {
+    width: 100%;
+}
+.p-fv__content {
+    padding: 30px;
+    padding-left: calc((100vw - 1200px) / 2);
+    align-self: center;
+}
+.p-fv__title {
+    font-size: clamp(1.25rem, 5vw, 4rem);
+    font-weight: bold;
+}
+.p-fv__text {
+    margin-top: 30px;
+    font-size: 1.125rem;
+    line-height: 1.85;
+}
+.p-fv__button {
+    font-size: 1.25rem;
+    margin-top: 30px;
 }
 .p-course {
     display: grid;
